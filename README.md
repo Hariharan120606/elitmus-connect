@@ -46,8 +46,6 @@ Use the **1-Click Evaluator Quick-Login** on the home screen or enter any of the
 | **Evans** | `ELM-2021-4109` | 2021 | Flipkart | Kuala Lumpur |
 | **Russell** | `ELM-2023-1920` | 2023 | Grab | Singapore |
 
-*(Note: Logging in as **Aarav Sharma (Razorpay)** demonstrates **Colleague Shield** automatically hiding **Meera Deshmukh (Razorpay)** until toggled off.)*
-
 ---
 
 ## 5. Tech Stack & Local Setup
