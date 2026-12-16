@@ -42,11 +42,11 @@ Use the **1-Click Evaluator Quick-Login** on the home screen or enter any of the
 
 | Name | eLitmus ID | Batch | Company | City |
 | :--- | :--- | :--- | :--- | :--- |
-| **Aarav Sharma** | `ELM-2022-8841` | 2022 | Razorpay | Bengaluru |
-| **Ananya Nair** | `ELM-2021-4109` | 2021 | Flipkart | Bengaluru |
-| **Rohan Kulkarni** | `ELM-2023-1920` | 2023 | Grab | Singapore |
+| **Kosei** | `ELM-2022-8841` | 2022 | Razorpay | Avadi |
+| **Evans** | `ELM-2021-4109` | 2021 | Flipkart | Kuala Lumpur |
+| **Russell** | `ELM-2023-1920` | 2023 | Grab | Singapore |
 
-*(Note: Logging in as **Aarav Sharma (Razorpay)** demonstrates **Colleague Shield** automatically hiding **Meera Deshmukh (Razorpay)** until toggled off.)*
+
 
 ---
 
